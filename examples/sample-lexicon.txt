@@ -1,0 +1,8 @@
+# Example lexicon for automatic multi-unit combination validation.
+# One word per line. Replace with your own dictionary.
+喜欢
+喜欢你
+你的
+小狗狗
+可爱
+小狗狗可爱

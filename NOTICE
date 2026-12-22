@@ -1,0 +1,19 @@
+Ayong Contrast Flow
+===================
+
+This project is derived from the "N-gram 啊勇对照流" implementation in Xime
+(Xime / 曦码 input method).
+
+Original project:
+    https://github.com/ximeiorg/Xime
+
+The extracted engine was adapted into a standalone Kotlin/JVM library:
+    - removed Android Context, Rime dictionary and UI dependencies;
+    - removed unrelated ONNX/bigram/trigram prediction code;
+    - decoupled word validation behind WordValidator so a client can supply
+      and switch its own lexicon;
+    - added Kotlin/JVM JSON persistence and tests.
+
+License: GNU GPL v3. See LICENSE.
+
+No real user learning data, lexicon, or pre-trained model is included.
