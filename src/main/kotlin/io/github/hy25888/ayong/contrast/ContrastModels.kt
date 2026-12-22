@@ -35,7 +35,7 @@ data class Prediction(
  * - 组合阈值 2；
  * - 不传 validator 时使用 [ContrastFlow.lexicon]。
  */
-data class LearnOptions(
+data class LearnOptions @JvmOverloads constructor(
     val combineContextEnabled: Boolean = true,
     val combineGlobalEnabled: Boolean = false,
     val combineThreshold: Int = ContrastFlow.DEFAULT_COMBINE_THRESHOLD,
